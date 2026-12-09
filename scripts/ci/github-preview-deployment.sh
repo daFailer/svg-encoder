@@ -8,8 +8,6 @@ set -Eeuo pipefail
 
 preview_url_re() {
   case "$1" in
-    chargeworth) printf '%s' '^https://chargeworth-f[1-4]\.lab\.michaelvogtherr\.de$' ;;
-    watchever) printf '%s' '^https://watchever-f[1-4]\.lab\.michaelvogtherr\.de$' ;;
     svg-encoder) printf '%s' '^https://svg-encoder-f[1-4]\.lab\.michaelvogtherr\.de$' ;;
     *) return 1 ;;
   esac
