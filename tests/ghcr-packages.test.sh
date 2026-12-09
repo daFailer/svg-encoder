@@ -66,7 +66,7 @@ publish_sh="$(cat "$root/scripts/ci/publish-image.sh")"
 expect_contains "$publish_sh" '--provenance=false'
 expect_contains "$publish_sh" '--sbom=false'
 
-if bash "$prune" chargeworth-app --from-json "$fixtures/ghcr-empty.json" >/dev/null 2>&1; then
+if bash "$prune" unknown-package --from-json "$fixtures/ghcr-empty.json" >/dev/null 2>&1; then
   fail "expected non-zero exit for a package name outside the allowlist"
 fi
 

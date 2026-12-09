@@ -27,6 +27,7 @@ steps:
       - npm run build
       - bash -n scripts/ci/*.sh
       - bash tests/ghcr-packages.test.sh
+      - bash tests/github-preview-deployment.test.sh
 
   - name: publish
     image: woodpeckerci/plugin-docker-buildx:6.1.2@sha256:d26b69cbe748b8a219c707e7889d5ffb3f9214bc3c480c30fe857ff85954267c
