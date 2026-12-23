@@ -1,5 +1,11 @@
 # SVG Encoder agent guide
 
+## AI-agent commit attribution
+
+Before creating a Git commit, follow `.agents/rules/ai-commit-attribution.md`.
+
+@.agents/rules/ai-commit-attribution.md
+
 ## Side branch names
 
 - Branch from up-to-date `main` unless the user explicitly names another base.
